@@ -1,2 +1,2 @@
-aws --version
+java --version
 
